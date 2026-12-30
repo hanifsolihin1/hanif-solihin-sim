@@ -1,0 +1,6 @@
+{
+  "name": "Hanif Solihin Simulator",
+  "description": "Game simulasi 3D ala GTA 5 berlatar rumah dan sekolah Indonesia dengan tekstur HD dan animasi karakter mulus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
